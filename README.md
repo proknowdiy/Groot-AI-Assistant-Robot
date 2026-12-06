@@ -162,12 +162,9 @@ sudo apt install -y \
 Create the project directory and clone the repository:
 
 ```bash
-sudo mkdir -p /root/my_projects
-cd /root/my_projects
+sudo git clone https://github.com/proknowdiy/Groot-AI-Assistant-Robot.git 
 
-sudo git clone https://github.com/proknowdiy/groot_ai_assistant.git 
-
-cd /root/my_projects/groot_ai_assistant
+cd Groot-AI-Assistant-Robot
 ```
 
 ### 5. Install Python Dependencies
@@ -205,7 +202,7 @@ rm vosk-model-small-en-us-0.15.zip
 The project directory should now contain:
 
 ```text
-groot_ai_assistant/
+Groot-AI-Assistant-Robot/
 ├── groot_ai_assistant.py
 └── vosk-model-small-en-us-0.15/
 ```
@@ -264,8 +261,6 @@ The application handles audio sample-rate conversion for Vosk and Gemini.
 
 After completing the setup, start the assistant:
 
-If you are not in the Project Folder, Run:
-
 ```bash
 sudo python3 groot_ai_assistant.py
 ```
@@ -276,7 +271,7 @@ Say one of the supported wake phrases:
 - Hey Groot
 - Hi Groot
 
-Groot will wake up, move its head, and start interacting with you.
+Groot will wake up, move its hat, and start interacting with you.
 
 ## ⚙️ Automatic Startup on Boot
 
@@ -366,7 +361,7 @@ sudo journalctl -u groot-ai -b --no-pager
 ## 📁 Repository Structure
 
 ```text
-groot_ai_assistant/
+Groot-AI-Assistant-Robot/
 │
 ├── README.md
 ├── groot_ai_assistant.py
