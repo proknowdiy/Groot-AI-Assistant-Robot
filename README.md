@@ -159,12 +159,18 @@ sudo apt install -y \
 
 ### 4. Clone the Repository
 
-Create the project directory and clone the repository:
+Clone the project directly into your home directory[root]:
 
 ```bash
-sudo git clone https://github.com/proknowdiy/Groot-AI-Assistant-Robot.git 
+cd ~
+
+git clone https://github.com/proknowdiy/Groot-AI-Assistant-Robot.git
 
 cd Groot-AI-Assistant-Robot
+```
+The project directory will be:
+```bash
+/root/Groot-AI-Assistant-Robot
 ```
 
 ### 5. Install Python Dependencies
@@ -185,21 +191,13 @@ Download the small English model:
 
 ```bash
 wget https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip
-```
 
-Extract it:
-
-```bash
 unzip vosk-model-small-en-us-0.15.zip
-```
 
-Remove the downloaded archive after extraction:
-
-```bash
 rm vosk-model-small-en-us-0.15.zip
 ```
 
-The project directory should now contain:
+The extracted model folder should be present inside the project directory:
 
 ```text
 Groot-AI-Assistant-Robot/
@@ -243,7 +241,7 @@ The project uses a USB microphone for audio input and the RDK X5 audio output fo
 To check available audio devices:
 
 ```bash
-python3 -c "import sounddevice as sd; print(sd.query_devices())"
+python3 -c "import sounddevice as sd; print(sd.query_devices()); print('\nDefault devices:', sd.default.device)"
 ```
 
 In the original setup, the audio configuration was:
