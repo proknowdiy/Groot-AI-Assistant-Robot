@@ -7,8 +7,8 @@ After=network-online.target sound.target
 [Service]
 Type=simple
 User=root
-WorkingDirectory=/root/my_projects/groot_ai_assistant
-ExecStart=/usr/bin/python3 /root/my_projects/groot_ai_assistant/groot_ai_assistant.py
+WorkingDirectory=/root/Groot-AI-Assistant-Robot
+ExecStart=/usr/bin/python3 /root/Groot-AI-Assistant-Robot/groot_ai_assistant.py
 Restart=on-failure
 RestartSec=5
 Environment=PYTHONUNBUFFERED=1
