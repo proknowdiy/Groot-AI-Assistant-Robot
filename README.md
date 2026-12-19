@@ -6,7 +6,7 @@ The project combines AI, voice interaction, robotics, electronics, and 3D printi
 
 ## 🎥 Project Video
 
-**YouTube Build Video:** Coming soon!
+**YouTube Build Video:** https://youtu.be/8EiPMVPzzB8
 
 ## ✨ Features
 
